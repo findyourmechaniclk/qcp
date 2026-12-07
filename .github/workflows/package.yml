@@ -33,13 +33,17 @@ jobs:
             host: ubuntu-24.04-arm
             archive_fragment: linux-aarch64-musl
             update_rust: true
+            cache: true
 
           - target: x86_64-apple-darwin
             host: macos-15
             archive_fragment: osx-x86_64
+            cache: true
+
           - target: aarch64-apple-darwin
             host: macos-15
             archive_fragment: osx-aarch64
+            cache: true
 
           # freebsd cross-builds as of 31 Mar 2025 but is untested.
           #- target: x86_64-unknown-freebsd
